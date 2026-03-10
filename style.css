@@ -1,0 +1,360 @@
+/* =============================== */
+/*          GLOBAL STYLES          */
+/* =============================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* =============================== */
+/*             HEADER              */
+/* =============================== */
+
+#header {
+  background-color: #0077b6;
+  color: white;
+  padding: 20px 10px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+#header h1 {
+  margin: 10px 0;
+  font-size: 2em;
+}
+
+#header h4 {
+  font-size: 1.1em;
+  font-weight: normal;
+  max-width: 70%;
+  margin: 10px auto;
+  line-height: 1.5;
+}
+
+/* =============================== */
+/*              NAVBAR             */
+/* =============================== */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #555;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  padding: 10px 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  margin-right: 10px;
+}
+
+.navbar a:hover {
+  background-color: #000;
+}
+
+.navbar a.active {
+  background-color: #0077b6;
+}
+
+/* --- Lang buttons --- */
+.nav-right {
+  margin-left: auto;
+  display: flex;
+  gap: 10px;
+}
+
+.lang-btn {
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.lang-btn:hover {
+  background: #005f8e;
+  transform: scale(1.05);
+}
+
+/* =============================== */
+/*              MAIN               */
+/* =============================== */
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  align-self: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.leftcol {
+  padding-right: 10px;
+}
+
+.rightcol {
+  padding-left: 10px;
+}
+
+/* =============================== */
+/*              CARD               */
+/* =============================== */
+
+.card {
+  background: linear-gradient(135deg, #f7f6f6, #e6e6e6);
+  padding: 20px;
+  border-radius: 12px;
+  margin: 40px 0;
+  font-size: 18px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  border: 1px solid #ddd;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(135deg, #ffffff, #f0f0f0);
+}
+
+/* Card titles */
+.card h3 {
+  color: #0077b6;
+  text-transform: uppercase;
+  font-size: 20px;
+  border-bottom: 2px solid #0077b6;
+  padding-bottom: 5px;
+  margin-top: 0;
+}
+
+/* Details sections */
+.card details {
+  margin-top: 10px;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+}
+
+.card summary {
+  text-align: left;
+  cursor: pointer;
+  font-weight: bold;
+  color: #0077b6;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.card summary:hover {
+  color: #005f8e;
+}
+
+.card p {
+  text-align: justify;
+  word-wrap: break-word;
+  line-height: 1.6;
+  color: #333;
+  opacity: 0.95;
+  margin: 5px 0;
+}
+
+/* =============================== */
+/*       CONTACT INLINE STYLE      */
+/* =============================== */
+
+.contact-inline {
+  background: #f9f9f9;
+  padding: 40px 20px;
+  border-radius: 8px;
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+  align-items: center;
+}
+
+.contact-inline h2 {
+  color: #0077b6;
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+.contact-intro {
+  color: #444;
+  margin-bottom: 30px;
+  font-size: 1.05em;
+}
+
+/* Ligne de contacts */
+.contact-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 40px;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.05em;
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+.contact-list li i {
+  color: #0077b6;
+  font-size: 1.2em;
+}
+
+.contact-list a {
+  color: #0077b6;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-list a:hover {
+  color: #005f8e;
+  text-decoration: underline;
+}
+
+/* --- Responsive --- */
+@media screen and (max-width: 700px) {
+  .contact-list {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .contact-inline {
+    padding: 25px 10px;
+  }
+}
+
+/* =============================== */
+/*             FOOTER              */
+/* =============================== */
+
+footer {
+  background: #0077b6;
+  color: white;
+  padding: 12px;
+  margin-top: auto;
+  text-align: center;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* =============================== */
+/*          RESPONSIVE FIX         */
+/* =============================== */
+
+/* --- For tablets --- */
+@media screen and (max-width: 1024px) {
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .leftcol, .rightcol {
+    width: 95%;
+    padding: 0;
+  }
+
+  .card {
+    margin: 20px 0;
+  }
+}
+
+/* --- For phones --- */
+@media screen and (max-width: 700px) {
+
+  /* Navbar stacked vertically */
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px;
+  }
+
+  .navbar a {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    margin: 4px 0;
+  }
+
+  .nav-right {
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  /* Adjust buttons */
+  .lang-btn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  /* Text readability */
+  .card p {
+    text-align: left;
+    font-size: 16px;
+  }
+
+  /* Layout simplification */
+  main {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .card {
+    width: 95%;
+    margin: 15px 0;
+  }
+
+  #header h4 {
+    max-width: 90%;
+    font-size: 0.95em;
+  }
+
+  .contact-info {
+    width: 90%;
+    font-size: 16px;
+  }
+}

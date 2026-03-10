@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Alexandre Hergaux's Resume</title>
+        <link rel="stylesheet" href="./style.css">
+        <link rel="icon" href="data:,">
+    </head>
+
+    <body>
+        <header id="header">
+            <h1><strong>Alexandre Hergaux</strong></h1>
+            <h4 id="aboutme"></h4>
+        </header>
+        <div class="navbar">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+            <a class="active" href="#"><i class="fa fa-fw fa-home"></i> Home</a>
+            <a href="./contact.html"><i class="fa fa-fw fa-phone"></i> Contact</a>
+            <a href="https://github.com/ahergaux" target="_blank"><i class="fa fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/alexandre-hergaux/" target="_blank"><i class="fa fa-linkedin"></i> LinkedIn</a>
+            <div class="nav-right">
+                <button class="lang-btn" onclick="chLanguage('en')">EN</button>
+                <button class="lang-btn" onclick="chLanguage('fr')">FR</button>
+            </div>        
+        </div>
+        
+        <main>
+            <div class="lefttcol">
+                <div class="card">
+                    <h3 id="title_study"><bold>Studies 📖</bold></h3>
+                    <div id="study-list"></div>
+                </div>
+                <div class="card">
+                    <h3 id="title_intern"><bold>Internships</bold></h3>
+                    <div id="intern-list"></div>
+                </div>
+                <div class="card">
+                    <h3 id="title_work"><bold>Work Experiences</bold></h3>
+                    <div id="work-list"></div>
+                </div>
+                <div class="card">
+                    <h3 id="title_dev"><bold>Dev Projects</bold></h3>
+                    <div id="dev-list"></div>
+                </div>
+                <div class="card">
+                    <h3 id="title_otherexp"><bold>Original Experiences</bold></h3>
+                    <div id="otherexp-list"></div>
+                </div>
+            </div>
+            
+            
+            <div class="rightcol">
+                <div class="card">
+                    <h3 id="title_proglang"><bold>Programming Languages >_</bold></h3>
+                    <p id="proglang"></p>
+                </div>
+
+                <div class="card">
+                    <h3 id="title_lang"><bold>Languages 🌍</bold></h3>
+                    <p id="lang"></p>
+                </div>
+
+                <div class="card">
+                    <h3 id="title_interest"><bold>Interests</bold></h3>
+                    <p id="interest"></p>
+                </div>
+            </div>
+        </main>
+            
+        <footer>
+            <p>© 2025 - Alexandre Hergaux's Resume version</p>
+        </footer>
+        
+        <script src="main.js"></script>
+        <script>
+            chLanguage('en')
+        </script>
+    </body>
+</html>

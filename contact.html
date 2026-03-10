@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Alexandre Hergaux's Resume</title>
+        <link rel="stylesheet" href="./style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+
+    <body>
+        <header id="header">
+            <h1><bolt>Alexandre Hergaux</bolt></h1>
+            <h4 id="aboutme"></h4>
+        </header>
+        <div class="navbar">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+            <a href="./index.html"><i class="fa fa-fw fa-home"></i> Home</a>
+            <a class="active" href="#"><i class="fa fa-fw fa-phone"></i> Contact</a>
+            <a href="https://github.com/ahergaux" target="_blank"><i class="fa fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/alexandre-hergaux/" target="_blank"><i class="fa fa-linkedin"></i> LinkedIn</a>
+            <div class="nav-right">
+                <button class="lang-btn" onclick="chLanguage('en')">EN</button>
+                <button class="lang-btn" onclick="chLanguage('fr')">FR</button>
+            </div>
+        </div>
+
+        <main>
+            <section class="contact-inline">
+                <h2>📬 Contact Information</h2>
+                <p class="contact-intro">
+                </p>
+
+                <ul class="contact-list">
+                <li>
+                    <p id="situation"></p>
+                </li>
+                <li>
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:alexandre.hergaux@icloud.com">alexandre.hergaux@icloud.com</a>
+                </li>
+                <li>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/alexandrehergaux/" target="_blank">linkedin.com/in/alexandrehergaux</a>
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+33625444836">+33 6 25 44 48 36</a>
+                </li>
+                <li>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Paris, France 🇫🇷
+                </li>
+                </ul>
+            </section>
+        </main>
+        <footer>
+            <p>© 2025 - Alexandre Hergaux's Resume version</p>
+        </footer>
+
+        <script src="main.js"></script>
+        <script>chLanguage('en')</script>
+    </body>
+</html>
